@@ -15,7 +15,7 @@ bun dev
 ```
 
 
-Ticket number: 6514
+
 
 Whitelist url: https://app.mrgain.io/
 
